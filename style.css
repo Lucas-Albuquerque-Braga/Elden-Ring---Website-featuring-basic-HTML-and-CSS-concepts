@@ -35,3 +35,16 @@ li{
     font-weight: lighter;
     text-align: justify;
 }
+footer{
+    margin-top: 40px;
+    padding: 18px 24px;
+    background-color: rgba(39, 39, 32, 0.85);
+    border-top: 2px solid rgb(184, 151, 76);
+    text-align: center;
+}
+footer p{
+    margin: 0;
+    color: rgb(232, 210, 153);
+    font-size: 16px;
+    text-align: center;
+}
