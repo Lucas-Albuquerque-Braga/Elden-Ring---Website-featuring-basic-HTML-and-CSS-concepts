@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+SC:wght@300;400;500;600;700&display=swap');
 body{
     background-image: url(imagens/Fundo.png);
+    background-size: cover;
     color: rgb(232, 210, 153);
 }
 h1{
@@ -16,13 +17,14 @@ h2{
 }
 h3{
     font-family: 'Cinzel';
-    font-size: 24px;
+    font-size: 22px;
 }
 p{
     font-family: 'Times New Roman', Times, sans-serif;
     font-size: 20px;
     font-weight: lighter;
     text-align: justify;
+    color: rgb(212, 201, 177);
 }
 #Preview{
     display: block;
@@ -34,6 +36,7 @@ li{
     font-size: 18px;
     font-weight: lighter;
     text-align: justify;
+    color: rgb(212, 201, 177);
 }
 footer{
     margin-top: 40px;
